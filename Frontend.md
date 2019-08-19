@@ -1,6 +1,6 @@
 Editor: Bootstrap Studio
 
-Export for assets and .hmtl files.
+Export for assets and .html files.
 
 Put /assets into /public
 
