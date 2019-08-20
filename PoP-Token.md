@@ -1,0 +1,5 @@
+1. client generates an asymmetric key pair (e.g. RSA or EC)
+1. client sends the public key part to identityserver along with the token request
+1. identityserver will embed the key into the access token (inside the cnf claim)
+1. client will use the private key to sign the HTTP requests, the resource server will use the public key from the access token to verify the signatures
+
